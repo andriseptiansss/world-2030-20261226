@@ -3,8 +3,8 @@
 import os
 
 TEXT = (
-    "In 2030 your fridge orders the milk itself, then charges you $2.99 "
-    "a month for the premium shelf it keeps it on."
+    "In 2030, your fridge orders the milk itself, then charges you $2.99 "
+    "a month for the premium shelf it sits on."
 )
 
 
